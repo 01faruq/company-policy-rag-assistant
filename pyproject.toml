@@ -1,7 +1,7 @@
 [project]
 name = "policy-qa"
 version = "0.1.0"
-description = "Add your description here"
+description = "Company Policy Q&A Assistant using RAG with verbatim citations, FastAPI, ChromaDB, and Groq"
 readme = "README.md"
 authors = [
     { name = "01faruq", email = "umarsulyman11@gmail.com" }
